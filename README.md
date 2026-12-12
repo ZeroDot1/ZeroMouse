@@ -15,8 +15,9 @@ sizes.
 
 - Ten cursor sizes from 24 to 512 pixels, including 36 and 72 pixels for common
   KDE size choices.
-- Bright yellow-green fills with dark outlines for visibility on light and dark
-  surfaces.
+- Bright safety-vest neon yellow-green fills with pure black outlines for maximum
+  contrast on light and dark surfaces, tuned for calibrated displays (sRGB,
+  Rec.709, Adobe RGB).
 - Distinct symbols for pointer, text, hand, move, resize, help, zoom, forbidden,
   and other common cursor roles.
 - An animated hourglass for waiting and a rocket for progress feedback.

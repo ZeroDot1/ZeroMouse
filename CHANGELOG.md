@@ -1,6 +1,14 @@
 
 # Changelog
 
+## 1.0.8
+
+- Switched to a maximum-saturation safety-vest neon palette (`#CCFF00` / `#FFFF00`)
+  with pure black outlines (`#000000`) for high visibility on calibrated displays
+  (sRGB, Rec.709, Adobe RGB).
+- Included all 23 cursors in `preview/zeromouse-preview.png` and embedded an sRGB
+  ICC profile for accurate color-managed rendering.
+
 ## 1.0.7
 
 - Fixed conflicting X11 cursor aliases and deduplicated the alias mappings.
