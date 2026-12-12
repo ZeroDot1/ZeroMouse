@@ -1,6 +1,13 @@
 
 # Changelog
 
+## 1.0.7
+
+- Fixed conflicting X11 cursor aliases and deduplicated the alias mappings.
+- Removed the Windows cursor backup and empty installation directory after
+  restoring the previous cursor settings.
+- Aligned the cursor theme name with its directory and added an Adwaita fallback.
+
 ## 1.0.6
 
 - Added cursor names used by Qt and Linux desktops, with dedicated artwork for
