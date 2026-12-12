@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render README-ready PNG and GIF previews of the ZeroMouse cursor artwork."""
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageCms, ImageDraw, ImageFont
 import build
 
 ROOT = Path(__file__).resolve().parent
@@ -16,9 +16,10 @@ def font(size):
             return ImageFont.truetype(candidate, size)
     return ImageFont.load_default()
 
-names = ["left_ptr", "hand", "text", "move", "ew-resize", "ns-resize",
-         "nwse-resize", "crosshair", "not-allowed", "help", "zoom-in",
-         "zoom-out", "pencil", "watch", "progress"]
+names = ["left_ptr", "hand", "text", "vertical-text", "move", "ew-resize",
+         "ns-resize", "nwse-resize", "nesw-resize", "up-arrow", "crosshair",
+         "not-allowed", "help", "zoom-in", "zoom-out", "pencil", "copy",
+         "link", "context-menu", "grab", "grabbing", "watch", "progress"]
 cell_w, cell_h, cols = 176, 150, 6
 rows = (len(names) + cols - 1) // cols
 sheet = Image.new("RGB", (cols * cell_w, rows * cell_h), BG)
@@ -30,7 +31,8 @@ for i, name in enumerate(names):
     label = name.replace("_", " ")
     box = d.textbbox((0, 0), label, font=font(14))
     d.text((x + (cell_w - (box[2]-box[0]))//2, y + 108), label, fill=FG, font=font(14))
-sheet.save(OUT / "zeromouse-preview.png", optimize=True)
+srgb_profile = ImageCms.ImageCmsProfile(ImageCms.createProfile("sRGB")).tobytes()
+sheet.save(OUT / "zeromouse-preview.png", optimize=True, icc_profile=srgb_profile)
 
 for name, frames, ms in (("hourglass", 6, 110), ("rocket", 4, 100)):
     images=[]

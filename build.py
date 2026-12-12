@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "zeromouse" / "cursors"
 SIZES = (24, 32, 36, 48, 64, 72, 96, 128, 256, 512)
 SUPERSAMPLE = 4
-GREEN = (128, 255, 0, 255)
+GREEN = (204, 255, 0, 255)
 YELLOW = (255, 255, 0, 255)
 DARK = (0, 0, 0, 255)
 
