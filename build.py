@@ -9,9 +9,9 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "zeromouse" / "cursors"
 SIZES = (24, 32, 36, 48, 64, 72, 96, 128, 256, 512)
 SUPERSAMPLE = 4
-GREEN = (190, 255, 0, 255)
-YELLOW = (234, 255, 72, 255)
-DARK = (17, 35, 8, 255)
+GREEN = (128, 255, 0, 255)
+YELLOW = (255, 255, 0, 255)
+DARK = (0, 0, 0, 255)
 
 def scaled_poly(draw, points, color, s, outline=None, width=1):
     pts=[(round(x*s),round(y*s)) for x,y in points]
