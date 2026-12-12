@@ -5,6 +5,8 @@ vision.** Designed from lived experience with visual impairment, it uses neon
 lime to yellow-green artwork, dark outlines, distinct shapes, and large cursor
 sizes.
 
+> **Arch Linux / AUR:** Available as [`zeromouse-cursor-theme-git`](https://aur.archlinux.org/packages/zeromouse-cursor-theme-git) — install with `yay -S zeromouse-cursor-theme-git` or `paru -S zeromouse-cursor-theme-git`.
+
 ![ZeroMouse theme preview](preview/zeromouse-preview.png)
 
 [Hourglass animation](preview/hourglass-animation.gif) · [Rocket launch animation](preview/rocket-animation.gif)
