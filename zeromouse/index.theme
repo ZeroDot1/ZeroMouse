@@ -1,4 +1,5 @@
 [Icon Theme]
-Name=ZeroMouse Neon Launch
+Name=ZeroMouse
 Comment=Neon lime XCursor theme with an animated hourglass and launch rocket
 Example=left_ptr
+Inherits=Adwaita
