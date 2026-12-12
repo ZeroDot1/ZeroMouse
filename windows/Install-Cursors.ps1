@@ -122,6 +122,12 @@ try {
                 }
             }
             Send-CursorRefresh
+            Remove-Item -LiteralPath $BackupPath -Force -ErrorAction SilentlyContinue
+            $backupDirectory = Split-Path -Parent $BackupPath
+            if ((Test-Path -LiteralPath $backupDirectory -PathType Container) -and
+                -not (Get-ChildItem -LiteralPath $backupDirectory -Force | Select-Object -First 1)) {
+                Remove-Item -LiteralPath $backupDirectory -Force -ErrorAction SilentlyContinue
+            }
             Write-Output 'The previous Windows cursor settings have been restored.'
         } else {
             Write-Warning 'No cursor backup was found; Windows cursor settings were left unchanged.'
