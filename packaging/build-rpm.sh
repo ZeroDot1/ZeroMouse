@@ -12,6 +12,7 @@ mkdir -p "$out_dir" "$top/BUILD" "$top/BUILDROOT" "$top/RPMS" \
 cp -a "$root/zeromouse/." "$top/SOURCES/zeromouse/"
 cp -a "$root/LICENSE" "$root/README.md" "$top/SOURCES/zeromouse/"
 cp -a "$root/preview" "$top/SOURCES/zeromouse/"
+cp -a "$root/scripts/configure-user-cursors.sh" "$top/SOURCES/zeromouse/"
 tar -czf "$top/SOURCES/zeromouse.tar.gz" -C "$top/SOURCES" zeromouse
 rpmbuild -bb "$root/packaging/rpm/zeromouse-cursor-theme.spec" \
   --define "_topdir $top" --define "_rpmdir $top/RPMS" \

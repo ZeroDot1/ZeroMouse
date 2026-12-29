@@ -19,11 +19,13 @@ busy and launch feedback cursors with sizes from 24 through 512 pixels.
 %install
 install -d %{buildroot}%{_datadir}/icons/ZeroMouse
 cp -a cursors index.theme %{buildroot}%{_datadir}/icons/ZeroMouse/
+install -Dm755 configure-user-cursors.sh %{buildroot}%{_datadir}/zeromouse/configure-user-cursors.sh
 
 %files
 %license LICENSE
 %doc README.md preview
 %{_datadir}/icons/ZeroMouse/
+%{_datadir}/zeromouse/
 
 %changelog
 * Thu Nov 12 2026 ZeroMouse contributors - %{theme_version}-1

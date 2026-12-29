@@ -48,9 +48,22 @@ frames, aliases, and the Windows CUR/ANI output. It produces:
 
 Wayland support depends on the desktop environment and compositor. KDE Plasma
 and other XCursor-compatible environments can select the theme directly.
-ZeroMouse provides aliases for Qt on X11 and for common desktop and browser
-cursor roles. Applications that draw their own cursors can still show their
-own artwork.
+ZeroMouse provides aliases for Qt and common desktop and browser cursor roles.
+Some Wayland applications, including fre:ac through its smooth library, read
+`XCURSOR_THEME` and `XCURSOR_SIZE` from their environment. On Plasma, run the
+following as your regular user after installing the package.
+
+```sh
+/usr/share/zeromouse/configure-user-cursors.sh install
+```
+
+Log out and back in, then restart affected applications. The script reads the
+cursor theme and size from Plasma at login and exports them when ZeroMouse is
+selected. To remove the configuration, run
+`/usr/share/zeromouse/configure-user-cursors.sh remove` and log in again.
+For a portable archive, run `scripts/configure-user-cursors.sh install` from
+the extracted directory. Applications that draw their own cursors can still
+show their own artwork.
 
 ## Build packages on GitHub
 

@@ -11,4 +11,5 @@ package() {
   install -dm755 "$pkgdir/usr/share/icons/ZeroMouse"
   cp -a "$startdir/zeromouse/." "$pkgdir/usr/share/icons/ZeroMouse/"
   install -Dm644 "$startdir/LICENSE" "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+  install -Dm755 "$startdir/scripts/configure-user-cursors.sh" "$pkgdir/usr/share/zeromouse/configure-user-cursors.sh"
 }

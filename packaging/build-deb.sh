@@ -11,6 +11,7 @@ mkdir -p "$out_dir" "$stage/DEBIAN" \
   "$stage/usr/share/icons/ZeroMouse" \
   "$stage/usr/share/doc/zeromouse-cursor-theme/preview"
 cp -a "$root/zeromouse/." "$stage/usr/share/icons/ZeroMouse/"
+install -Dm755 "$root/scripts/configure-user-cursors.sh" "$stage/usr/share/zeromouse/configure-user-cursors.sh"
 cp -a "$root/preview/." "$stage/usr/share/doc/zeromouse-cursor-theme/preview/"
 install -m644 "$root/LICENSE" "$stage/usr/share/doc/zeromouse-cursor-theme/copyright"
 install -m644 "$root/README.md" "$stage/usr/share/doc/zeromouse-cursor-theme/README.md"
